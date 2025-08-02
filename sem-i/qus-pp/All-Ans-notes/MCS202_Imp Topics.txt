@@ -1,0 +1,22 @@
+Imp Topics:
+------------------------------------------
+
+1 : Compute the physical memory address: 
+	i. CS : IP =̅ 0FABh : 01FAh
+	ii. SS : SP =̅ 1F0Ah : 0267h 
+
+2 : Boolean functions:	((A + B’)’)’ + A . B’
+
+3 : 2’s complement notation of 8 bits
+
+* : registers and main memory
+
+* : SR Filp-Flop etc | Master-Slave flip-flop?
+
+* : SR latch etc.
+
+* : adder
+
+* : 8086 microprocessor
+
+* : program using 8086 assembly language
